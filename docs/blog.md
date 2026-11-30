@@ -17,7 +17,7 @@ A report will be shared after the event so come back to our ConnOSS Blog in 2027
 
 Earlier this year, we had a workhop at deRSE. As a spin off, we submitted a contribution to the post-proceedings journal issue and it was accepted!
 
-Sefidbari, M., Jafarbigloo, A., Gan, L., Stervbo, U., Druskat, S., Thiery, F., Mathiak, B., Nieße, A., Werth, O., Ferenz, S., & Castro, L. J. G. (2026). A Community-Based Crosswalk Analysis of Research Software Metadata Schemas. Electronic Communications of the EASST, 86(1). [https://doi.org/10.14279/eceasst.v86.1.2800]
+Sefidbari, M., Jafarbigloo, A., Gan, L., Stervbo, U., Druskat, S., Thiery, F., Mathiak, B., Nieße, A., Werth, O., Ferenz, S., & Castro, L. J. G. (2026). A Community-Based Crosswalk Analysis of Research Software Metadata Schemas. Electronic Communications of the EASST, 86(1). [DOI:10.14279/eceasst.v86.1.2800](https://doi.org/10.14279/eceasst.v86.1.2800)
 
 **Abstract:** High-quality research software metadata is crucial to achieve Findable,Accessible, Interoperable, and Reusable research software (FAIR4RS). Currently,software metadata is created using a wide range of schemas and vocabularies thatdiffer in structure and scope. This heterogeneity limits interoperability and reuse,leading to inconsistencies across systems. Existing initiatives such as Schema.org1and CodeMeta2provide an important foundation for research software metadata,but they do not fully capture the diversity of metadata concepts used across thebroader ecosystem. In this work, we present a systematic crosswalk analysis of 21metadata resources including research softwaremetadata schemas,vocabularies,andontologies, using a reference set of properties from CodeMeta and Schema.org.From this analysis, we identify overlaps and inconsistencies across existing meta-data approaches, and assess the extent to which CodeMeta properties are representedacross the analyzed schemas. Our analysis identifies distinct areas of gaps withinCodeMeta, revealing that dimensions such as research context, operational behav-ior, modern software infrastructure, and accessibility and ethical considerations arecurrently missing or underrepresented. Also, our findings provide a consolidated,community-informed view of the current research software metadata landscape,highlighting areas of convergence and divergence among the analyzed resources.This work contributes to ongoing efforts toward implementing the FAIR4RS princi-ples and thus improving the interoperability and reuse of research software.
 
@@ -26,7 +26,7 @@ Sefidbari, M., Jafarbigloo, A., Gan, L., Stervbo, U., Druskat, S., Thiery, F., M
 
 ## 2026 ConnOSS at deRSE Collaborations Workshop
 
-We has a great session at deRSE CW in Göttingen on the last day, 2026.09.25 where we discussed the ConnOSS metadata schema and corresponding profile plus our metadata extraction tool (CoMET-RS) and curation tool (SMECS). More information at [https://events.hifis.net/event/3249/contributions/24052/]
+We has a great session at deRSE CW in Göttingen on the last day, 2026.09.25 where we discussed the ConnOSS metadata schema and corresponding profile plus our metadata extraction tool (CoMET-RS) and curation tool (SMECS). More information at the [session page](https://events.hifis.net/event/3249/contributions/24052/)
 
 ## 2026 ConnOSS at deRSE
 

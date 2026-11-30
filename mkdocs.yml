@@ -7,7 +7,7 @@ theme:
   favicon: images/logo.png
   palette:
     primary: teal
-    accent: teal
+    accent: indigo
   features:
     - navigation.footer
   copyright: "&copy; 2025 ConnOSS Project. All rights reserved."
