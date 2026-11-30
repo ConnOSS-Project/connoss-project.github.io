@@ -4,13 +4,6 @@
 <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 30px; margin: 30px 0;">
 
 <div style="text-align: center;">
-  <a href="https://www.zbmed.de" target="_blank">
-    <img src="../images/ZBMED.png" alt="ZB MED Logo" style="height: 80px; max-width: 200px;">
-  </a>
-  <p style="margin-top: 10px; font-size: 14px;"><strong>ZB MED</strong><br>Information Centre for Life Sciences</p>
-</div>
-
-<div style="text-align: center;">
   <a href="https://www.gesis.org" target="_blank">
     <img src="../images/GESIS.png" alt="GESIS Logo" style="height: 80px; max-width: 200px;">
   </a>
@@ -25,36 +18,30 @@
 </div>
 
 <div style="text-align: center;">
-  <a href="https://www.offis.de" target="_blank">
-    <img src="../images/OFFIS.png" alt="OFFIS Logo" style="height: 80px; max-width: 200px;">
+  <a href="https://www.zbmed.de" target="_blank">
+    <img src="../images/ZBMED.png" alt="ZB MED Logo" style="height: 80px; max-width: 200px;">
   </a>
-  <p style="margin-top: 10px; font-size: 14px;"><strong>OFFIS</strong><br>Institute for Information Technology</p>
+  <p style="margin-top: 10px; font-size: 14px;"><strong>ZB MED</strong><br>Information Centre for Life Sciences</p>
 </div>
 
 </div>
 
 
-## Authors
-
-👤 **[Leyla Jael Castro](https://orcid.org/0000-0003-3986-0510)**  
-ZB MED - Information Centre for Life Sciences
+## PIs
 
 👤 **[Brigitte Mathiak](https://orcid.org/0000-0003-1793-9615)**  
-GESIS - Leibniz-Institut für Sozialwissenschaften  
+GESIS - Leibniz-Institut für Sozialwissenschaften (partner) 
 
 👤 **[Astrid Nieße](https://orcid.org/0000-0003-1881-9172)**  
-Carl von Ossietzky Universität Oldenburg
+Carl von Ossietzky Universität Oldenburg (partner)
 
-## Contributors
+👤 **[Leyla Jael Castro](https://orcid.org/0000-0003-3986-0510)**  
+ZB MED - Information Centre for Life Sciences (coordinator partner)
 
-👤 **[Stephan Ferenz](https://orcid.org/0000-0001-9523-7227)**  
-Carl von Ossietzky Universität Oldenburg 
+## Research and development team
 
 👤 **[Lu Gan](https://orcid.org/0000-0001-5844-3021)**  
 GESIS - Leibniz-Institut für Sozialwissenschaften 
-
-👤 **[Oliver Werth](https://orcid.org/0000-0002-6767-5905)**  
-OFFIS - Institute for Information Technology 
 
 👤 **[Aida Jafarbigloo](https://orcid.org/0000-0002-1435-0584)**  
 Carl von Ossietzky Universität Oldenburg
@@ -67,6 +54,14 @@ ZB MED - Information Centre for Life Sciences
 
 👤 **[Lukas Hassel](https://orcid.org/0009-0003-1671-4382)**  
 ZB MED - Information Centre for Life Sciences
+
+## Contributors
+
+👤 **[Stephan Ferenz](https://orcid.org/0000-0001-9523-7227)**  
+Carl von Ossietzky Universität Oldenburg 
+
+👤 **[Oliver Werth](https://orcid.org/0000-0002-6767-5905)**  
+OFFIS - Institute for Information Technology 
 
 ## Get in Touch
 
