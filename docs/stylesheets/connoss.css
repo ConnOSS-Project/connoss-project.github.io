@@ -296,7 +296,7 @@
 
 /* Professional links */
 .md-content a {
-  color: #642a66;
+  color: #642a66 !important;
   text-decoration: none;
   transition: color 0.2s ease;
 }
