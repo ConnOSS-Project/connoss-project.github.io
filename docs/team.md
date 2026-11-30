@@ -29,14 +29,14 @@
 
 ## PIs
 
+👤 **[Leyla Jael Castro](https://orcid.org/0000-0003-3986-0510)**  
+ZB MED - Information Centre for Life Sciences (coordinator partner)
+
 👤 **[Brigitte Mathiak](https://orcid.org/0000-0003-1793-9615)**  
 GESIS - Leibniz-Institut für Sozialwissenschaften (partner) 
 
 👤 **[Astrid Nieße](https://orcid.org/0000-0003-1881-9172)**  
 Carl von Ossietzky Universität Oldenburg (partner)
-
-👤 **[Leyla Jael Castro](https://orcid.org/0000-0003-3986-0510)**  
-ZB MED - Information Centre for Life Sciences (coordinator partner)
 
 ## Research and development team
 
@@ -73,7 +73,6 @@ For technical support, bug reports, or feature requests, please:
 
 1. Check our [GitHub Issues](https://github.com/connoss-project/connoss-project.github.io/issues)
 2. Create a new issue if your problem isn't already reported
-3. Contact us directly at [xxx](xxx)
 
 ## Collaboration Opportunities
 
