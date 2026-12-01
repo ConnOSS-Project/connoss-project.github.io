@@ -295,15 +295,40 @@
 }
 
 /* Professional links */
-.md-content a {
-  color: #642a66 !important;
+.md-content a:not(.md-button):not(.headerlink) {
+  color: #1b5e4a;
+  font-weight: 600;
   text-decoration: none;
-  transition: color 0.2s ease;
+  border-radius: 2px;
+  transition: color 0.2s ease, background-color 0.2s ease;
 }
 
-.md-content a:hover {
-  color: #1c5e5b;
-  text-decoration: underline;
+.md-content a:not(.md-button):not(.headerlink):visited {
+  color: #335098;
+}
+
+.md-content a:not(.md-button):not(.headerlink):hover {
+  color: #0f3d31;
+  text-decoration: none;
+  background-color: rgba(42, 102, 78, 0.08);
+}
+
+.md-content a:not(.md-button):not(.headerlink):focus-visible {
+  outline: 2px solid #2a664e;
+  outline-offset: 2px;
+  color: #0f3d31;
+  text-decoration: none;
+}
+
+.md-content a[href^="http"]:not(.md-button)::after {
+  content: "↗";
+  display: inline-block;
+  margin-left: 0.18em;
+  font-size: 0.78em;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  vertical-align: 0.05em;
 }
 
 /* Clean scrollbar */

@@ -7,3 +7,13 @@
   <link rel="cite-as" href="https://w3id.org/connoss/ro-crate">
   <link rel="related" href="https://doi.org/10.5281/zenodo.15616384">
 {% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script>
+    document.querySelectorAll('.md-content a[href^="http"]:not(.md-button)').forEach(function (link) {
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener noreferrer");
+    });
+  </script>
+{% endblock %}
