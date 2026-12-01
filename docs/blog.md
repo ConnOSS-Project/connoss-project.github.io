@@ -3,7 +3,7 @@ Welcome to the ConnOSS blog! Here we share updates, tutorials, and insights from
 
 ## 2027 ConnOSS and DMP4NFDI mini-hackathon
 
-Together with [DMP4NFDI](https://dmp.services.base4nfdi.de/) we are organizing a one-day hackathon on 2026.02.22 at ZB MED in Cologne!
+Together with [DMP4NFDI](https://dmp.services.base4nfdi.de/) we are organizing a one-day hackathon on 2027.02.22 at ZB MED in Cologne!
 
 During all 2026, in collaboration with the [NFDI Research Software Metadata Working Group](https://doi.org/10.5281/zenodo.19732950), we worked hard to get the [ConnOSS metadata schema](https://purls.helmholtz-metadaten.de/connoss/) done, an extension to CodeMeta and schema.org based on needs identified from the deRSE and NFDI communities. We have also work on the [corresponding profile](https://connoss-project.github.io/vocab/Profiles/) with details on obligation levels and cardinality.  
 
@@ -34,15 +34,4 @@ We participated in deRSE Conference 2026 in Stuttgart with four contributions:
 - A talk where we introduced our project [ConnOSS](https://events.hifis.net/event/2945/contributions/21160/)
 - A talk with updates from our metadata extraction tool, CoMET-RS, and its [coverage of GitLab repositories](https://events.hifis.net/event/2945/contributions/21166/)
 - A poster about [metadata extraction tools](https://events.hifis.net/event/2945/contributions/21334/)
-- A workshop session to discuss [metadata for reserach software](https://events.hifis.net/event/2945/contributions/21102/)
-
-
-## Future posts
-
-*Coming soon!* We're working on our first blog posts about:
-
-- Project milestones and development updates
-- Technical insights into metadata extraction
-- Tutorials for researchers using ConnOSS
-- Community stories and case studies
-- Conference presentations and publications
+- A workshop session to discuss [metadata for research software](https://events.hifis.net/event/2945/contributions/21102/)
